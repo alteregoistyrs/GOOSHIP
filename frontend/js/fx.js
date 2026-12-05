@@ -1,0 +1,1 @@
+for(let i=0;i<12;i++){const p=document.createElement("div");p.className="petal";p.textContent="🌸";p.style.cssText=`left:${Math.random()*100}%;font-size:${12+Math.random()*14}px;animation-duration:${9+Math.random()*9}s;animation-delay:${-Math.random()*12}s;opacity:.6`;document.body.appendChild(p)}
