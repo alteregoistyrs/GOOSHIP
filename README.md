@@ -1,4 +1,4 @@
-# 🎌 GOOSHIP
+#  GOOSHIP
 Anime • Movies • Games • Friends. Static frontend + Flask/SQLite backend.
 
 ## Local chalao
